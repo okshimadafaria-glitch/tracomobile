@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Traço caligráfico oficial + ponto índigo-cobalto (#5B7CFF) sobre fundo #1C1D20 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M33,67 C39,50 47,42 53,45 C58,48 51,63 57,65 C63,67 70,53 75,40" />
+    <path android:fillColor="#5B7CFF" android:pathData="M71,71 m-4.4,0 a4.4,4.4 0 1,0 8.8,0 a4.4,4.4 0 1,0 -8.8,0" />
+</vector>

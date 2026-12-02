@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.Traco" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_bg</item>
+    </style>
+    <color name="window_bg">#F6F5F2</color>
+    <color name="ic_bg">#1C1D20</color>
+</resources>
